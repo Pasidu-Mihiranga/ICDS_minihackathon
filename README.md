@@ -1,4 +1,4 @@
-# ICDS2025 Mini-Hackathon: Submission Generator
+# ICDS2025 Mini-Hackathon: Submissions
 
 This repo contains a simple baseline to train on `data_minihackathon_train.csv` and generate predictions for `data_minihackathon_test.csv` to produce a Kaggle-ready `submission.csv` with columns `ID,drug_category`.
 
